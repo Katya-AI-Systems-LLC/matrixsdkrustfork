@@ -148,9 +148,9 @@ impl SqliteStoreConfig {
         self
     }
 
-    /// Define the maximum pool size for [`deadpool_sqlite`].
+    /// Define the maximum pool size for [`deadpool`].
     ///
-    /// See [`deadpool_sqlite::PoolConfig::max_size`] to learn more.
+    /// See [`deadpool::managed::PoolConfig::max_size`] to learn more.
     pub fn pool_max_size(mut self, max_size: usize) -> Self {
         self.pool_config.max_size = max(POOL_MINIMUM_SIZE, max_size);
         self

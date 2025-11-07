@@ -30,8 +30,8 @@ use tracing::{error, warn};
 use zeroize::Zeroize;
 
 use crate::{
-    error::{Error, Result},
     connection::Connection as SqliteAsyncConn,
+    error::{Error, Result},
     OpenStoreError, RuntimeConfig, Secret,
 };
 
