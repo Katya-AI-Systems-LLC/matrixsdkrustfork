@@ -21,7 +21,6 @@ use std::{
 };
 
 use async_trait::async_trait;
-use deadpool_sqlite::Object as SqliteAsyncConn;
 use itertools::Itertools;
 use matrix_sdk_store_encryption::StoreCipher;
 use ruma::{serde::Raw, time::SystemTime, OwnedEventId, OwnedRoomId};
@@ -32,6 +31,7 @@ use zeroize::Zeroize;
 
 use crate::{
     error::{Error, Result},
+    connection::Connection as SqliteAsyncConn,
     OpenStoreError, RuntimeConfig, Secret,
 };
 
